@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ekodama.pro // Service guide mockups</title>
+<link rel="icon" href="clone/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Inconsolata:wght@500;600;700&display=swap">
+<style>
+  :root { --root:#f7f5f0; --soil:#3b322c; --water:#6b9ac4; --water-ink:#3f6f99; --seed:#e89b48; --stem:#657d58; --line:#d8cbb9; --muted:#6f655d; --card:#fffdf9; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--root); color:var(--soil); font:400 16.5px/1.6 Figtree, system-ui, sans-serif; }
+  a { color: var(--water-ink); }
+  .mono { font-family: Inconsolata, monospace; text-transform: uppercase; letter-spacing: .14em; font-size: 11.5px; font-weight: 600; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
+  header.top { background: var(--soil); color: var(--root); padding: 56px 0 48px; }
+  header.top .mono { color: var(--seed); }
+  h1 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.05; letter-spacing: -0.02em; margin: 14px 0 18px; font-weight: 800; }
+  header.top p { max-width: 68ch; color: #e9e1d6; margin: 0 0 10px; }
+  .btn { display:inline-flex; gap:8px; align-items:center; border-radius:999px; padding:12px 22px; font:700 12px Inconsolata, monospace; letter-spacing:.12em; text-transform:uppercase; text-decoration:none; }
+  .btn-p { background: var(--water); color: #fff; } .btn-g { border:1px solid var(--root); color: var(--root); }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; margin-top: 24px; }
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.015em; margin: 10px 0 18px; font-weight: 700; }
+  .eb { color: var(--water-ink); }
+  .lede { max-width: 70ch; color: var(--muted); margin: 0 0 28px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--card); border: 1px solid var(--line); }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px; border-top: 1px solid var(--line); }
+  th { font: 600 11px Inconsolata, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); background: #f1ebe2; }
+  td:first-child { font-weight: 700; width: 24%; }
+  .gap { color: #a4532f; font-weight: 600; }
+  .opt { display: grid; grid-template-columns: 1.25fr 1fr; gap: 36px; align-items: start; padding: 36px 0; border-top: 1px solid var(--line); }
+  .opt:first-of-type { border-top: 0; }
+  .opt img { width: 100%; border: 1px solid var(--line); display: block; background: #fff; }
+  .opt h3 { font-size: 24px; margin: 8px 0 10px; letter-spacing: -0.01em; }
+  .opt .tag { color: var(--seed); }
+  .opt dl { margin: 14px 0 18px; font-size: 15px; }
+  .opt dt { font: 600 11px Inconsolata, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--stem); margin-top: 12px; }
+  .opt dd { margin: 3px 0 0; }
+  .opt .try { font: 700 12px Inconsolata, monospace; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+  .rec { background: var(--card); border: 1px solid var(--soil); padding: 28px 30px; box-shadow: 0 18px 40px -28px rgba(59,50,44,.45); }
+  .rec .mono { color: var(--seed); }
+  .badge { display:inline-block; background: var(--seed); color: var(--soil); font: 700 10.5px Inconsolata, monospace; letter-spacing: .12em; padding: 3px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+  ul.clean { padding-left: 18px; margin: 8px 0 18px; } ul.clean li { margin: 6px 0; }
+  .two { display:grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+  .shots { display:grid; grid-template-columns: 2fr 1fr; gap: 20px; align-items:start; margin-top: 24px; }
+  .shots img { width:100%; border:1px solid var(--line); }
+  .cap { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  footer { padding: 36px 0 60px; font-size: 13.5px; color: var(--muted); }
+  @media (max-width: 860px) { .opt, .two, .shots { grid-template-columns: 1fr; } .wrap { padding: 0 20px; } td:first-child { width: 36%; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <span class="mono">Ekodama.pro // Working mockup // 26 Nov 2026</span>
+    <h1>A guide on the homepage, so visitors reach the right service in one or two clicks</h1>
+    <p>The question: can a visitor who needs training, an analysis, or support on a project find the matching service fast, without learning the site's vocabulary first?</p>
+    <p>This mockup clones three pages of ekodama.pro (home, services, contact) and adds one new section under the hero. Five versions of that section can be compared with the switcher at the bottom right of every page.</p>
+    <div class="btns">
+      <a class="btn btn-p" href="clone/index.html?option=e#ekg-guide">Open the clone (recommended option) →</a>
+      <a class="btn btn-g" href="clone/index.html?option=off">The homepage as it is today</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <span class="mono eb">01 // What the site already has</span>
+    <h2>Plenty of content, no front door</h2>
+    <p class="lede">The site already describes eight practice areas, three expert-review modes, five domains, twelve deliverables, and thirteen projects. A visitor who reads finds the answer. A visitor who scans for "do they do training?" has to translate the need into a practice-area title first.</p>
+    <table>
+      <tr><th>Where</th><th>What is there today</th><th>Does it route a visitor to a service?</th></tr>
+      <tr><td>Homepage hero</td><td>Title, short description, two buttons: Browse portfolio and Contact.</td><td>No. Both buttons skip the services.</td></tr>
+      <tr><td>Who we work with</td><td>Three scrolling rows of 34 job titles, from Head of Sustainability to Doctoral Researcher.</td><td>Recognition only. The titles are not clickable.</td></tr>
+      <tr><td>Expert review &amp; advisory</td><td>Three modes: review the work, a call or second opinion, an expert on hand.</td><td>Partly. Clear for "I need an opinion", silent on training or studies.</td></tr>
+      <tr><td>Expertise &amp; Services</td><td>Auto-playing tour of the eight practice areas, with a photo and a paragraph each.</td><td>Partly. The visitor must know which title matches the need.</td></tr>
+      <tr><td>Services page</td><td>Expert-review modes, five domains, twelve deliverables, a five-stage workflow, science communication.</td><td>Yes, for a patient reader. Long page, no shortcut.</td></tr>
+      <tr><td>Projects page</td><td>Thirteen projects with filters by type (eight) and location.</td><td>Indirectly, by example.</td></tr>
+      <tr><td>Contact page</td><td>Name, organisation, email, free subject, message.</td><td class="gap">No field says what kind of help the visitor wants.</td></tr>
+      <tr><td>Search</td><td>None.</td><td class="gap">Missing.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="mono eb">02 // Five options</span>
+    <h2>One section under the hero, five ways to build it</h2>
+    <p class="lede">All five use the same content, taken word for word from the live site. Only the routing is new: which service fits which need, topic, and stage. Every path ends on the contact form, already filled in with what the visitor chose or typed.</p>
+
+    <div class="opt">
+      <img src="img/option-a.png" alt="Option A: three steps of choices with three suggested services below" loading="lazy">
+      <div>
+        <span class="mono tag">Option A</span>
+        <h3>Guided finder</h3>
+        <p>Three rows of choices: what the visitor needs, the topic, and where the project stands. Suggestions update after the first click.</p>
+        <dl>
+          <dt>Strengths</dt><dd>Most precise match. The contact form arrives with need, topic, and stage, which makes the first reply faster.</dd>
+          <dt>Limits</dt><dd>Feels like a form. Three decisions before the full answer, which some visitors will skip.</dd>
+        </dl>
+        <a class="try" href="clone/index.html?option=a#ekg-guide">Try option A →</a>
+      </div>
+    </div>
+
+    <div class="opt">
+      <img src="img/option-b.png" alt="Option B: a search bar with results grouped by services, deliverables, projects and articles" loading="lazy">
+      <div>
+        <span class="mono tag">Option B</span>
+        <h3>Search bar</h3>
+        <p>One box, results as you type, grouped into services, deliverables, past projects, and articles.</p>
+        <dl>
+          <dt>Strengths</dt><dd>Fast for visitors who know their words ("baseline", "allometry"). It also exposes the 19 articles, which today only appear in a carousel.</dd>
+          <dt>Limits</dt><dd>Needs words. Results depend on the keyword list behind each service, and that list has to exist in eight languages.</dd>
+        </dl>
+        <a class="try" href="clone/index.html?option=b#ekg-guide">Try option B →</a>
+      </div>
+    </div>
+
+    <div class="opt">
+      <img src="img/option-c.png" alt="Option C: five large tiles, one per need, with services opening below" loading="lazy">
+      <div>
+        <span class="mono tag">Option C</span>
+        <h3>Doors</h3>
+        <p>Five tiles: training, an analysis or a study, support on a project, an independent opinion, a tool or a visual. One click opens the matching services.</p>
+        <dl>
+          <dt>Strengths</dt><dd>One click, nothing to type. Easy on a phone and easy to translate.</dd>
+          <dt>Limits</dt><dd>Coarse. Five doors must cover every case, and a visitor between two doors has to guess.</dd>
+        </dl>
+        <a class="try" href="clone/index.html?option=c#ekg-guide">Try option C →</a>
+      </div>
+    </div>
+
+    <div class="opt">
+      <img src="img/option-d.png" alt="Option D: a question box with suggested services and a button to send the question" loading="lazy">
+      <div>
+        <span class="mono tag">Option D</span>
+        <h3>Ask a question</h3>
+        <p>A text box for the visitor's situation in a sentence or two. The guide suggests services, then offers to send the question as written.</p>
+        <dl>
+          <dt>Strengths</dt><dd>Captures the visitor's own words, which make the most useful enquiries. Shortens the step between reading and writing.</dd>
+          <dt>Limits</dt><dd>Matching long sentences by keywords is approximate. An AI version would understand better, but it adds running costs, a privacy notice, and the risk of a bot answering in Ekodama's name.</dd>
+        </dl>
+        <a class="try" href="clone/index.html?option=d#ekg-guide">Try option D →</a>
+      </div>
+    </div>
+
+    <div class="opt">
+      <img src="img/option-e.png" alt="Option E: the five tiles plus a search box below" loading="lazy">
+      <div>
+        <span class="mono tag">Option E <span class="badge">Recommended</span></span>
+        <h3>Doors plus one box</h3>
+        <p>The five doors from option C, and under them a single box that searches as you type and turns into a question if nothing fits.</p>
+        <dl>
+          <dt>Strengths</dt><dd>One click for most visitors, words for the rest, and the contact form at the end of both paths.</dd>
+          <dt>Limits</dt><dd>Taller than C alone. Needs the keyword lists of option B.</dd>
+        </dl>
+        <a class="try" href="clone/index.html?option=e#ekg-guide">Try option E →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="mono eb">03 // Recommendation</span>
+    <h2>Option E, directly under the hero</h2>
+    <div class="rec">
+      <span class="mono">Why</span>
+      <ul class="clean">
+        <li>Visitors arrive from LinkedIn, a referral, or a conference. They know their problem, not Ekodama's service titles. The doors use their words.</li>
+        <li>The box catches what doors miss ("biochar", "a quick second opinion") and turns a dead end into a message.</li>
+        <li>The prefilled contact form is the part most likely to bring clients. It removes the blank-page moment, where many enquiries stop.</li>
+        <li>No AI, no account, no tracking: nothing leaves the browser until the visitor presses send. That matches the promises of the scientific-integrity page.</li>
+      </ul>
+      <span class="mono">Two small extras, worth doing whatever the option</span>
+      <ul class="clean">
+        <li>A "What kind of help?" dropdown on the contact form, with the same five needs. It works on its own, even without the guide.</li>
+        <li>A "Start here" link in the header menu that jumps to the guide.</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <div><img src="img/contact-prefilled.png" alt="Contact form with subject and message filled in by the guide" loading="lazy"><p class="cap">The contact form, opened from the guide. Subject and message arrive filled in (orange outline in the mockup only).</p></div>
+      <div><img src="img/option-e-mobile.png" alt="Option E on a phone" loading="lazy"><p class="cap">Option E on a phone: the doors become a compact list.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <span class="mono eb">04 // About this mockup</span>
+      <h2>What works, what does not</h2>
+      <ul class="clean">
+        <li>Static copy of the home, services, and contact pages as published on 26 Nov 2026, in English only.</li>
+        <li>Every service, deliverable, project, and article title in the guide comes from the live site. Only the routing is new.</li>
+        <li>Links to other pages (about, projects, insights, lab) open the live site in a new tab.</li>
+        <li>Carousels, the theme switch, and the language menu do not work in the copy.</li>
+        <li>The contact form sends nothing. Pressing send shows a notice.</li>
+        <li>Pages carry a noindex tag, so search engines should not list this copy next to ekodama.pro.</li>
+      </ul>
+    </div>
+    <div>
+      <span class="mono eb">05 // Moving it to the real site</span>
+      <h2>Rough size of the change</h2>
+      <ul class="clean">
+        <li>One React component (a <code>ServiceGuide</code> section on the homepage) and a routing table next to the services in <code>src/lib/content.ts</code>.</li>
+        <li>The contact form reads <code>subject</code> and <code>message</code> from the address, the way the mockup does.</li>
+        <li>New text keys in the eight locale files. For option E, the keyword lists need a translation pass per language, the longest part of the work.</li>
+        <li>Rough effort: about half a day for option C alone, one to two days for option E with translations. To confirm once the option is chosen.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Mockup built from www.ekodama.pro on 26 Nov 2026. Sources and rebuild steps: <code>_source/README.md</code> next to the published folder.</div>
+</footer>
+</body>
+</html>
